@@ -6,3 +6,6 @@
 
 # hlb pull-request
 ![hlb_pull-request](https://raw.githubusercontent.com/wiki/mpppk/hlb/images/hlb_pull-request.gif)
+
+# hlb selfupdate
+![hlb_selfupdate](https://raw.githubusercontent.com/wiki/mpppk/hlb/images/hlb_selfupdate.gif)
